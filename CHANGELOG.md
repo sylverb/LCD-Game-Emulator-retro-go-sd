@@ -1,6 +1,7 @@
 # Changelog
 
-## [v0.0.3]
+## [v1.0.0]
+Stable version release
 
 ### Added
 
@@ -12,7 +13,7 @@
 
 ### Fixed
 
-- Fixed video sync.
+- Nothing.
 
 ### Install
 
